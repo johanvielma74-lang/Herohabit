@@ -1,0 +1,5 @@
+{
+  "name": "HabitHero",
+  "description": "Una aplicación para construir hábitos duraderos y superar retos semanales personalizados con IA.",
+  "requestFramePermissions": ["geolocation"]
+}
